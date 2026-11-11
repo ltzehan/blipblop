@@ -11,6 +11,7 @@ include:
   - ./immich/docker-compose.yml
   - ./pgadmin/docker-compose.yml
   - ./backrest/docker-compose.yml
+  - ./airtrail/docker-compose.yml
 
 networks:
   caddy:

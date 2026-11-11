@@ -16,3 +16,5 @@ immich/data/
 pgadmin/.env
 
 backrest/backrest/
+
+airtrail/.env
