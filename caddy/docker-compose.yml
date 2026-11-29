@@ -16,4 +16,5 @@ services:
           - authentik.blipblop.internal
           - dawarich.blipblop.internal
           - immich.blipblop.internal
+          - airtrail.blipblop.internal
 
